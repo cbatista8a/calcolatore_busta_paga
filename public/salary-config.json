@@ -1,0 +1,81 @@
+{
+  "items": [
+    {
+      "id": "irpef",
+      "name": "IRPEF",
+      "description": "Imposta sul reddito delle persone fisiche",
+      "type": "deduction",
+      "calculationType": "progressive",
+      "value": 0,
+      "brackets": [
+        {"limit": 15000, "rate": 23},
+        {"limit": 28000, "rate": 25},
+        {"limit": 50000, "rate": 35},
+        {"limit": null, "rate": 43}
+      ],
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "inps",
+      "name": "INPS - Contributi Previdenziali",
+      "description": "Contributi Previdenziali INPS",
+      "type": "deduction",
+      "calculationType": "percentage",
+      "value": 9.19,
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "regional_tax",
+      "name": "Addizionale Regionale IRPEF",
+      "description": "Addizionale Regionale (Lombardía)",
+      "type": "deduction",
+      "calculationType": "percentage",
+      "value": 1.23,
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "municipal_tax",
+      "name": "Addizionale Comunale IRPEF",
+      "description": "Addizionale Comunale (Milano)",
+      "type": "deduction",
+      "calculationType": "percentage",
+      "value": 0.8,
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": "bonus",
+      "name": "Premio di Produzione",
+      "description": "Premio di fine anno",
+      "type": "addition",
+      "calculationType": "fixed",
+      "value": 2000,
+      "enabled": false,
+      "order": 5
+    },
+    {
+      "id": "thirteenth_month",
+      "name": "Tredicesima Mensilità",
+      "description": "Mensilità aggiuntiva",
+      "type": "addition",
+      "calculationType": "percentage",
+      "value": 8.33,
+      "enabled": true,
+      "order": 6
+    },
+    {
+      "id": "ticket_restaurant",
+      "name": "Buoni Pasto",
+      "description": "Buoni pasto giornalieri",
+      "type": "addition",
+      "calculationType": "fixed",
+      "value": 7,
+      "perDay": true,
+      "enabled": true,
+      "order": 9
+    }
+  ]
+}
