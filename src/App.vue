@@ -42,14 +42,14 @@ const handleCalculate = (grossSalary: number) => {
         <div class="inline-block mb-4">
           <div class="text-5xl mb-2">💰</div>
         </div>
-        <h1 class="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-indigo-600 mb-3">Salary Calculator</h1>
-        <p class="text-gray-600 text-lg">Calculate your net annual and monthly salary with ease</p>
+        <h1 class="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-indigo-600 mb-3">Calcolatore Busta Paga</h1>
+        <p class="text-gray-600 text-lg">Calcola il tuo stipendio netto annuale e mensile</p>
       </header>
 
       <!-- Loading State -->
       <div v-if="isLoading" class="text-center py-16">
         <div class="inline-block animate-spin rounded-full h-16 w-16 border-4 border-blue-200 border-t-blue-600"></div>
-        <p class="mt-6 text-gray-600 text-lg font-medium">Loading configuration...</p>
+        <p class="mt-6 text-gray-600 text-lg font-medium">Caricamento configurazione...</p>
       </div>
 
       <!-- Error State -->
@@ -94,14 +94,14 @@ const handleCalculate = (grossSalary: number) => {
               d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"
             />
           </svg>
-          <p class="text-xl font-medium text-gray-600">Enter your gross annual salary to see the calculation</p>
-          <p class="text-sm text-gray-400 mt-2">Results will appear here once you submit the form</p>
+          <p class="text-xl font-medium text-gray-600">Inserisci la tua retribuzione annua lorda per vedere il calcolo</p>
+          <p class="text-sm text-gray-400 mt-2">I risultati appariranno qui dopo aver inviato il modulo</p>
         </div>
       </div>
 
       <!-- Footer -->
       <footer class="mt-16 text-center">
-        <p class="text-gray-400 text-sm">ℹ️ All calculations are estimates based on configured tax rates and deductions</p>
+        <p class="text-gray-400 text-sm">ℹ️ Tutti i calcoli sono stime basate su aliquote fiscali e detrazioni configurate</p>
       </footer>
     </div>
   </div>

@@ -42,11 +42,11 @@ const handleInput = (event: Event) => {
 
 <template>
   <div class="bg-white rounded-xl shadow-lg p-8 border border-gray-100">
-    <h2 class="text-2xl font-bold text-gray-800 mb-6">Gross Annual Salary</h2>
+    <h2 class="text-2xl font-bold text-gray-800 mb-6">Retribuzione Annua Lorda (RAL)</h2>
     <form @submit.prevent="handleSubmit" class="space-y-4">
       <div>
         <label for="salary" class="block text-sm font-medium text-gray-700 mb-2">
-          Enter your gross annual salary (€)
+          Inserisci la tua retribuzione annua lorda in euro
         </label>
         <input
           id="salary"
@@ -62,7 +62,7 @@ const handleInput = (event: Event) => {
         type="submit"
         class="w-full bg-linear-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-200 ease-in-out transform hover:scale-[1.02] active:scale-[0.98]"
       >
-        Calculate Net Salary
+        Calcola Stipendio Netto
       </button>
     </form>
   </div>

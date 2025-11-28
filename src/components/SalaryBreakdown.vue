@@ -16,12 +16,12 @@ const formatCurrency = (amount: number): string => {
 
 <template>
   <div class="bg-white rounded-xl shadow-lg p-8 border border-gray-100">
-    <h2 class="text-2xl font-bold text-gray-800 mb-6">Salary Breakdown</h2>
+    <h2 class="text-2xl font-bold text-gray-800 mb-6">Dettaglio Busta Paga</h2>
 
     <!-- Additions Section -->
     <div v-if="additions.length > 0" class="mb-6">
       <h3 class="text-lg font-semibold text-green-700 mb-3 flex items-center">
-        <span class="mr-2">+</span> Additions
+        <span class="mr-2">+</span> Competenze
       </h3>
       <div class="space-y-2">
         <div
@@ -38,7 +38,7 @@ const formatCurrency = (amount: number): string => {
     <!-- Deductions Section -->
     <div v-if="deductions.length > 0">
       <h3 class="text-lg font-semibold text-red-700 mb-3 flex items-center">
-        <span class="mr-2">-</span> Deductions
+        <span class="mr-2">-</span> Trattenute
       </h3>
       <div class="space-y-2">
         <div
@@ -53,7 +53,7 @@ const formatCurrency = (amount: number): string => {
     </div>
 
     <div v-if="additions.length === 0 && deductions.length === 0" class="text-center text-gray-500 py-4">
-      No items configured
+      Nessuna voce configurata
     </div>
   </div>
 </template>
